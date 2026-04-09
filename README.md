@@ -1,5 +1,14 @@
 # Expandable Nested Table (Task 3)
 
+## ▶️ Live Project
+
+You can directly view the working application here:
+
+🔗 https://metro-table.vercel.app
+
+---
+
+
 ## 📌 Overview
 This project is a React-based expandable nested table built as part of the assignment (Task 3).  
 It displays hierarchical data in a tree structure with support for expand/collapse and multi-row selection.
